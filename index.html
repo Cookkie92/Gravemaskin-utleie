@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haugaland Maskinutleie</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#" class="logo">
+        <span class="logo-mark">HM</span>
+        <span>Vikebygd Maskinutleie</span>
+      </a>
+      <button class="menu-btn" id="menuBtn">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#utstyr">Utstyr</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#admin-demo">Admin</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Maskinutleie lokalt</p>
+        <h1>Lei gravemaskin og utstyr uten styr</h1>
+        <p>
+          Se utstyr, sjekk ledige datoer og send forespørsel direkte.
+          En enklere måte å håndtere maskinutleie på.
+        </p>
+        <div class="hero-actions">
+          <a href="#booking" class="btn primary">Sjekk kalender</a>
+          <a href="#utstyr" class="btn secondary">Se utstyr</a>
+        </div>
+      </div>
+
+      <div class="hero-panel">
+        <p class="panel-title">Status denne uken</p>
+        <div class="mini-status">
+          <span class="dot green"></span> Ledig
+          <span class="dot red"></span> Opptatt
+          <span class="dot yellow"></span> Forespurt
+        </div>
+        <div class="hero-calendar-preview">
+          <div>Man <strong class="available">17</strong></div>
+          <div>Tir <strong class="available">18</strong></div>
+          <div>Ons <strong class="booked">19</strong></div>
+          <div>Tor <strong class="booked">20</strong></div>
+          <div>Fre <strong class="pending">21</strong></div>
+          <div>Lør <strong class="available">22</strong></div>
+          <div>Søn <strong class="available">23</strong></div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section" id="utstyr">
+      <div class="section-heading">
+        <p class="eyebrow">Til leie</p>
+        <h2>Utstyr og maskiner</h2>
+        <p>Velg kategori for å se tilgjengelig utstyr.</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="alle">Alle</button>
+        <button class="filter-btn" data-filter="maskin">Maskiner</button>
+        <button class="filter-btn" data-filter="tilbehor">Tilbehør</button>
+        <button class="filter-btn" data-filter="transport">Transport</button>
+      </div>
+
+      <div class="equipment-grid">
+        <article class="card" data-category="maskin">
+          <div class="card-img machine-one">Minigraver</div>
+          <div class="card-body">
+            <span class="tag">Maskin</span>
+            <h3>Minigraver 1.8 tonn</h3>
+            <p>Fin til hage, drenering, grøfting og mindre grunnarbeid.</p>
+            <ul>
+              <li>Skuffer kan følge med</li>
+              <li>Dag / helg / uke</li>
+              <li>Kan leveres etter avtale</li>
+            </ul>
+            <div class="card-bottom">
+              <strong>Fra 1 500 kr/dag</strong>
+              <a href="#booking" class="small-link" data-select-item="Minigraver 1.8 tonn">Sjekk dato</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="maskin">
+          <div class="card-img machine-two">Gravemaskin</div>
+          <div class="card-body">
+            <span class="tag">Maskin</span>
+            <h3>Gravemaskin 3.5 tonn</h3>
+            <p>For større jobber der det trengs mer kraft og rekkevidde.</p>
+            <ul>
+              <li>God kapasitet</li>
+              <li>Til grunnarbeid</li>
+              <li>Pris etter avtale</li>
+            </ul>
+            <div class="card-bottom">
+              <strong>Pris på forespørsel</strong>
+              <a href="#booking" class="small-link" data-select-item="Gravemaskin 3.5 tonn">Sjekk dato</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="tilbehor">
+          <div class="card-img attachment">Tilbehør</div>
+          <div class="card-body">
+            <span class="tag">Tilbehør</span>
+            <h3>Skuffer og pigghammer</h3>
+            <p>Ekstrautstyr til graving, planering og lettere demolering.</p>
+            <ul>
+              <li>Planeringsskuff</li>
+              <li>Graveskuff</li>
+              <li>Annet etter avtale</li>
+            </ul>
+            <div class="card-bottom">
+              <strong>Avtales</strong>
+              <a href="#booking" class="small-link" data-select-item="Skuffer og pigghammer">Sjekk dato</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="transport">
+          <div class="card-img trailer">Henger</div>
+          <div class="card-body">
+            <span class="tag">Transport</span>
+            <h3>Maskinhenger</h3>
+            <p>Henger for transport av mindre maskiner og utstyr.</p>
+            <ul>
+              <li>Kan leies separat</li>
+              <li>Passer minigraver</li>
+              <li>Henting/levering etter avtale</li>
+            </ul>
+            <div class="card-bottom">
+              <strong>Fra 500 kr/dag</strong>
+              <a href="#booking" class="small-link" data-select-item="Maskinhenger">Sjekk dato</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="booking">
+      <div class="booking-layout">
+        <div>
+          <p class="eyebrow">Bookingkalender</p>
+          <h2>Sjekk ledighet</h2>
+          <p>
+            Demoen viser hvordan kunden kan se ledige og opptatte dager.
+            Neste steg er å koble dette til en enkel database eller Google Sheet.
+          </p>
+
+          <div class="legend">
+            <span><i class="legend-box available"></i> Ledig</span>
+            <span><i class="legend-box booked"></i> Opptatt</span>
+            <span><i class="legend-box pending"></i> Forespurt</span>
+          </div>
+
+          <label class="select-label">
+            Velg utstyr
+            <select id="equipmentSelect">
+              <option>Minigraver 1.8 tonn</option>
+              <option>Gravemaskin 3.5 tonn</option>
+              <option>Skuffer og pigghammer</option>
+              <option>Maskinhenger</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="calendar-card">
+          <div class="calendar-header">
+            <button id="prevMonth">‹</button>
+            <h3 id="monthTitle">Juni 2026</h3>
+            <button id="nextMonth">›</button>
+          </div>
+
+          <div class="weekday-row">
+            <span>Man</span><span>Tir</span><span>Ons</span><span>Tor</span><span>Fre</span><span>Lør</span><span>Søn</span>
+          </div>
+
+          <div class="calendar-grid" id="calendarGrid"></div>
+        </div>
+      </div>
+
+      <div class="request-box">
+        <h3>Send forespørsel</h3>
+        <p>Valgte datoer legges automatisk inn i skjemaet.</p>
+
+        <form id="bookingForm">
+          <div class="form-grid">
+            <label>
+              Navn
+              <input type="text" required placeholder="Ola Nordmann" />
+            </label>
+
+            <label>
+              Telefon
+              <input type="tel" required placeholder="999 99 999" />
+            </label>
+
+            <label>
+              Valgt utstyr
+              <input type="text" id="bookingItem" readonly />
+            </label>
+
+            <label>
+              Datoer
+              <input type="text" id="bookingDates" readonly placeholder="Trykk på ledige datoer i kalenderen" />
+            </label>
+          </div>
+
+          <label>
+            Melding
+            <textarea rows="4" placeholder="Skriv gjerne litt om jobben, levering/henting og ønsket tidspunkt."></textarea>
+          </label>
+
+          <button class="btn primary" type="submit">Send bookingforespørsel</button>
+          <p class="form-message" id="bookingMessage"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section admin-section" id="admin-demo">
+      <div class="admin-layout">
+        <div>
+          <p class="eyebrow">Admin-demo</p>
+          <h2>Endre kalenderstatus</h2>
+          <p>
+            Dette er en demo av hvordan eier kan styre kalenderen.
+            I en ekte versjon må dette kobles til innlogging og lagring.
+          </p>
+          <div class="admin-note">
+            <strong>Demo:</strong> Trykk på en dato i kalenderen og velg status her.
+            Endringen skjer på skjermen, men lagres ikke permanent før backend er koblet på.
+          </div>
+        </div>
+
+        <div class="admin-panel">
+          <h3>Sett status</h3>
+          <p id="adminSelectedDate">Ingen dato valgt</p>
+          <div class="admin-actions">
+            <button data-admin-status="available" class="admin-btn available">Ledig</button>
+            <button data-admin-status="booked" class="admin-btn booked">Opptatt</button>
+            <button data-admin-status="pending" class="admin-btn pending">Forespurt</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="kontakt">
+      <div class="contact-box">
+        <div>
+          <p class="eyebrow">Kontakt</p>
+          <h2>Klar for å leie?</h2>
+          <p>Ring, send SMS eller bruk forespørselsskjemaet på siden.</p>
+        </div>
+
+        <div class="contact-info">
+          <p><strong>Telefon:</strong> 999 99 999</p>
+          <p><strong>E-post:</strong> post@maskinutleie.no</p>
+          <p><strong>Område:</strong> Haugalandet og omegn</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Haugaland Maskinutleie. Nettside og drift kan leveres av NokoTech.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
